@@ -1,10 +1,7 @@
 # Task 4 — Video Presentation Script
-**Target duration: approximately 6–6.5 minutes**
-
-Replace **[Your Name]** before recording. Show the matching PowerPoint slide while explaining each section.
 
 ## 0:00–0:35 | Slide 1 — Introduction
-Hello everyone. My name is [Your Name], and this is my Task 4 presentation for the ApexPlanet Data Analytics Internship. The topic is Data Storytelling and Statistical Validation. In this presentation, I will explain the business objective, summarize the important findings from the supplied sales dataset, present a hypothesis test, and finish with practical recommendations.
+Hello everyone. My name is Shaik Shareef, and this is my Task 4 presentation for the ApexPlanet Data Analytics Internship. The topic is Data Storytelling and Statistical Validation. In this presentation, I will explain the business objective, summarize the important findings from the supplied sales dataset, present a hypothesis test, and finish with practical recommendations.
 
 ## 0:35–1:15 | Slide 2 — Business objective and dataset
 The objective of this task is to convert data analysis into a clear business story and validate an important finding using statistics. I used the ApexPlanet Data Analytics Excel dataset. It contains 1,000 sales records and 12 original columns, including order date, customer details, city, product, category, quantity, unit price and total sales. The recorded dates range from January 2025 to January 2026. The total recorded sales are 139,399,439.65 dataset sales units. The workbook does not specify a currency, so I have not labelled these values as rupees or any other currency.
@@ -30,10 +27,3 @@ Based on the analysis, I recommend five actions. First, review Electronics at pr
 
 ## 6:05–6:25 | Slide 9 — Closing
 To conclude, this task helped me connect data quality, business storytelling and statistical testing. The key finding is that Electronics leads category revenue, while the gender comparison is not statistically significant. Thank you for watching my Task 4 presentation.
-
-## Recording checklist
-- Show the relevant slide while speaking.
-- Replace [Your Name] before recording.
-- Speak at a calm, clear pace and pause between slides.
-- Do not describe the sales figures as INR because the workbook does not specify a currency.
-- State the statistical decision accurately: **fail to reject H0**; do not claim that the groups are proven equal.
